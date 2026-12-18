@@ -1,0 +1,190 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Semantic Status Colors */
+  --color-success: #34D399;
+  --color-on-success: #090B10;
+  --color-success-container: #0B2920;
+  --color-on-success-container: #34D399;
+
+  --color-warning: #FBBF24;
+  --color-on-warning: #090B10;
+  --color-warning-container: #2C210B;
+  --color-on-warning-container: #FBBF24;
+
+  --color-error: #F87171;
+  --color-on-error: #090B10;
+  --color-error-container: #2F1417;
+  --color-on-error-container: #F87171;
+
+  /* Light Palette */
+  --color-light-background: #F8FAFC;
+  --color-light-on-background: #0F172A;
+  --color-light-sidebar: #F1F5F9;
+  --color-light-on-sidebar: #475569;
+  --color-light-surface: #FFFFFF;
+  --color-light-on-surface: #0F172A;
+  --color-light-surface-elevated: #F8FAFC;
+  --color-light-on-surface-elevated: #0F172A;
+  --color-light-surface-variant: #E2E8F0;
+  --color-light-on-surface-variant: #475569;
+  --color-light-border: #E2E8F0;
+  --color-light-text-secondary: #475569;
+  --color-light-text-muted: #64748B;
+  --color-light-primary: #1F57C9;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #EEF0FF;
+  --color-light-on-primary-container: #002B75;
+  --color-light-secondary: #006B5E;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #B5FFF0;
+  --color-light-on-secondary-container: #00201B;
+
+  /* Dark Palette */
+  --color-dark-background: #090B10;
+  --color-dark-on-background: #F4F6FA;
+  --color-dark-sidebar: #0D1017;
+  --color-dark-on-sidebar: #A0A9B8;
+  --color-dark-surface: #11151D;
+  --color-dark-on-surface: #F4F6FA;
+  --color-dark-surface-elevated: #171C26;
+  --color-dark-on-surface-elevated: #F4F6FA;
+  --color-dark-surface-variant: #1D2330;
+  --color-dark-on-surface-variant: #A0A9B8;
+  --color-dark-border: #252B37;
+  --color-dark-text-secondary: #A0A9B8;
+  --color-dark-text-muted: #697386;
+  --color-dark-primary: #5E8BFF;
+  --color-dark-on-primary: #090B10;
+  --color-dark-primary-container: #1A2B4C;
+  --color-dark-on-primary-container: #B3C5FF;
+  --color-dark-secondary: #35D0BA;
+  --color-dark-on-secondary: #090B10;
+  --color-dark-secondary-container: #0E2E2B;
+  --color-dark-on-secondary-container: #6AF9E2;
+
+  /* Font Families */
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-headline: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-label: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .text-display-lg {
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: -0.75px;
+    font-weight: 600;
+  }
+  .text-headline-lg {
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: -0.4px;
+    font-weight: 600;
+  }
+  .text-headline-md {
+    font-size: 18px;
+    line-height: 26px;
+    letter-spacing: -0.2px;
+    font-weight: 600;
+  }
+  .text-headline-sm {
+    font-size: 15px;
+    line-height: 22px;
+    letter-spacing: -0.1px;
+    font-weight: 600;
+  }
+  .text-body-lg {
+    font-size: 15px;
+    line-height: 22px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-body-md {
+    font-size: 13px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-body-sm {
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-label-lg {
+    font-size: 13px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    font-weight: 500;
+  }
+  .text-label-md {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.1px;
+    font-weight: 500;
+  }
+  .text-label-sm {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.2px;
+    font-weight: 500;
+  }
+  .text-mono-md {
+    font-size: 13px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    font-weight: 500;
+  }
+  .text-mono-sm {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+}
+
+.topology-grid {
+  background-image: radial-gradient(rgba(160, 169, 184, 0.14) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+@keyframes dashFlow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.flow-line {
+  stroke-dasharray: 4 4;
+  animation: dashFlow 1.8s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow-line {
+    animation: none;
+  }
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(160, 169, 184, 0.22);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(160, 169, 184, 0.36);
+}

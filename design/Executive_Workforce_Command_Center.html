@@ -1,0 +1,1503 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workforce Command Center — xWorkforce</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e965f126079b5a1b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#34D399',
+        'on-success': '#090B10',
+        'success-container': '#0B2920',
+        'on-success-container': '#34D399',
+        'warning': '#FBBF24',
+        'on-warning': '#090B10',
+        'warning-container': '#2C210B',
+        'on-warning-container': '#FBBF24',
+        'error': '#F87171',
+        'on-error': '#090B10',
+        'error-container': '#2F1417',
+        'on-error-container': '#F87171',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-sidebar': '#F1F5F9',
+        'light-on-sidebar': '#475569',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0F172A',
+        'light-surface-elevated': '#F8FAFC',
+        'light-on-surface-elevated': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-border': '#E2E8F0',
+        'light-text-secondary': '#475569',
+        'light-text-muted': '#64748B',
+        'light-primary': '#1F57C9',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EEF0FF',
+        'light-on-primary-container': '#002B75',
+        'light-secondary': '#006B5E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B5FFF0',
+        'light-on-secondary-container': '#00201B',
+        'dark-background': '#090B10',
+        'dark-on-background': '#F4F6FA',
+        'dark-sidebar': '#0D1017',
+        'dark-on-sidebar': '#A0A9B8',
+        'dark-surface': '#11151D',
+        'dark-on-surface': '#F4F6FA',
+        'dark-surface-elevated': '#171C26',
+        'dark-on-surface-elevated': '#F4F6FA',
+        'dark-surface-variant': '#1D2330',
+        'dark-on-surface-variant': '#A0A9B8',
+        'dark-border': '#252B37',
+        'dark-text-secondary': '#A0A9B8',
+        'dark-text-muted': '#697386',
+        'dark-primary': '#5E8BFF',
+        'dark-on-primary': '#090B10',
+        'dark-primary-container': '#1A2B4C',
+        'dark-on-primary-container': '#B3C5FF',
+        'dark-secondary': '#35D0BA',
+        'dark-on-secondary': '#090B10',
+        'dark-secondary-container': '#0E2E2B',
+        'dark-on-secondary-container': '#6AF9E2',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['15px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.7, 0, 0.84, 0)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    [hidden] { display: none !important; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .topology-grid {
+      background-image: radial-gradient(rgba(160, 169, 184, 0.12) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -24; }
+    }
+    .flow-line {
+      stroke-dasharray: 4 4;
+      animation: dashFlow 1.8s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .flow-line { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased selection:bg-dark-primary/30">
+
+<div class="min-h-screen flex bg-light-background dark:bg-dark-background">
+
+  <!-- COLLAPSIBLE LEFT SIDEBAR -->
+  <aside id="app-sidebar" class="w-60 shrink-0 min-h-screen bg-light-sidebar dark:bg-dark-sidebar border-r border-light-border dark:border-dark-border flex flex-col justify-between transition-transform duration-state-change ease-state-change">
+    <div class="flex flex-col">
+      <!-- Brand Identity -->
+      <div class="h-[52px] px-4 border-b border-light-border dark:border-dark-border flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-7 h-7 rounded bg-light-primary dark:bg-dark-primary flex items-center justify-center shrink-0">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="5" height="5" rx="1" stroke="#090B10" stroke-width="1.6"></rect>
+              <rect x="9" y="9" width="5" height="5" rx="1" stroke="#090B10" stroke-width="1.6"></rect>
+              <path d="M7 4.5H11.5V9" stroke="#090B10" stroke-width="1.6" stroke-linecap="round"></path>
+              <path d="M9 11.5H4.5V7" stroke="#090B10" stroke-width="1.6" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface leading-tight">xWorkforce</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary leading-none">DATAECONOMY</span>
+          </div>
+        </div>
+        <button id="sidebar-collapse-btn" type="button" aria-label="Toggle sidebar" class="w-7 h-7 rounded flex items-center justify-center text-light-text-secondary dark:text-dark-text-secondary hover:bg-light-surface-variant dark:hover:bg-dark-surface-variant">
+          <i data-lucide="panel-left-close" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- Workspace & Environment Switcher -->
+      <div class="p-3 border-b border-light-border dark:border-dark-border flex flex-col gap-2">
+        <button type="button" class="w-full px-2.5 py-1.5 rounded bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border flex items-center justify-between text-left hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+          <div class="flex items-center gap-2 min-w-0">
+            <span class="w-2 h-2 rounded-full bg-light-secondary dark:bg-dark-secondary shrink-0"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface truncate">Global Enterprise Ops</span>
+          </div>
+          <i data-lucide="chevrons-up-down" class="w-3.5 h-3.5 text-light-text-secondary dark:text-dark-text-secondary shrink-0"></i>
+        </button>
+        <div class="flex items-center justify-between px-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Environment</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">Production · Demo</span>
+        </div>
+      </div>
+
+      <!-- Navigation Groups -->
+      <nav aria-label="Primary navigation" class="p-2.5 flex flex-col gap-4 overflow-y-auto">
+        <!-- OVERVIEW -->
+        <div class="flex flex-col gap-0.5">
+          <div class="px-2 py-1 flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-text-secondary dark:text-dark-text-secondary">Overview</span>
+          </div>
+          <a href="#command-center" class="flex items-center justify-between px-2.5 py-1.5 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+            <span class="flex items-center gap-2.5">
+              <i data-lucide="layout-grid" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Command Center</span>
+            </span>
+          </a>
+          <a href="#activity" class="flex items-center justify-between px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-2.5">
+              <i data-lucide="activity" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Activity Center</span>
+            </span>
+          </a>
+          <a href="#notifications" class="flex items-center justify-between px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-2.5">
+              <i data-lucide="bell" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Notifications</span>
+            </span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">7</span>
+          </a>
+          <a href="#approvals" class="flex items-center justify-between px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-2.5">
+              <i data-lucide="shield-check" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Approvals</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center px-1.5 py-0.5 rounded bg-warning-container text-on-warning-container border border-warning/30 tabular-nums">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">4</span>
+            </span>
+          </a>
+        </div>
+
+        <!-- WORKFORCE -->
+        <div class="flex flex-col gap-0.5">
+          <button type="button" data-nav-toggle="nav-workforce" class="px-2 py-1 flex items-center justify-between w-full text-left text-light-text-secondary dark:text-dark-text-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider">Workforce</span>
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
+          </button>
+          <div id="nav-workforce" class="flex flex-col gap-0.5">
+            <a href="#digital-employees" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="cpu" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Digital Employees</span>
+            </a>
+            <a href="#teams" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="network" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Workforce Teams</span>
+            </a>
+            <a href="#marketplace" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="store" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Agent Marketplace</span>
+            </a>
+            <a href="#builder" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="sliders" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Agent Builder</span>
+            </a>
+            <a href="#skills" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="wrench" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Skills &amp; Tools</span>
+            </a>
+            <a href="#workflow-studio" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="git-branch" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Workflow Studio</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- BUSINESS SOLUTIONS -->
+        <div class="flex flex-col gap-0.5">
+          <button type="button" data-nav-toggle="nav-solutions" class="px-2 py-1 flex items-center justify-between w-full text-left text-light-text-secondary dark:text-dark-text-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider">Business Solutions</span>
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
+          </button>
+          <div id="nav-solutions" class="flex flex-col gap-0.5">
+            <a href="#xautopilot" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="database" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">xAutopilot</span>
+            </a>
+            <a href="#xrecruit" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="user-check" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">xRecruit</span>
+            </a>
+            <a href="#xvoice" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="phone-call" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">xVoice</span>
+            </a>
+            <a href="#xsupport" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="headphones" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">xSupport</span>
+            </a>
+            <a href="#xsales" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="trending-up" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">xSales</span>
+            </a>
+            <a href="#xdocs" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="file-text" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">xDocs</span>
+            </a>
+            <a href="#xfinance" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="landmark" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">xFinance</span>
+            </a>
+            <a href="#xit" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="server" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">xIT</span>
+            </a>
+            <a href="#xknowledge" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="book-open" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">xKnowledge</span>
+            </a>
+            <a href="#xmodernize" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="layers" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">xModernize</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- ENTERPRISE INTELLIGENCE -->
+        <div class="flex flex-col gap-0.5">
+          <button type="button" data-nav-toggle="nav-intel" class="px-2 py-1 flex items-center justify-between w-full text-left text-light-text-secondary dark:text-dark-text-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider">Intelligence</span>
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
+          </button>
+          <div id="nav-intel" class="flex flex-col gap-0.5">
+            <a href="#xdiscover" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="compass" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">xDiscover</span>
+            </a>
+            <a href="#xaivalue" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">xAIValue</span>
+            </a>
+            <a href="#xtwin" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="box" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">xTwin</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- GOVERNANCE -->
+        <div class="flex flex-col gap-0.5">
+          <button type="button" data-nav-toggle="nav-gov" class="px-2 py-1 flex items-center justify-between w-full text-left text-light-text-secondary dark:text-dark-text-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider">Governance</span>
+            <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+          </button>
+          <div id="nav-gov" class="flex flex-col gap-0.5" hidden>
+            <a href="#xcontrol" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="shield" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">xControl</span>
+            </a>
+            <a href="#policies" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="lock" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Policies &amp; Permissions</span>
+            </a>
+            <a href="#models" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="layers-2" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Model Management</span>
+            </a>
+            <a href="#evaluations" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Evaluations</span>
+            </a>
+            <a href="#audit" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="scroll-text" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Audit Trails</span>
+            </a>
+            <a href="#security" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="file-lock-2" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Security &amp; Compliance</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- ADMINISTRATION -->
+        <div class="flex flex-col gap-0.5">
+          <button type="button" data-nav-toggle="nav-admin" class="px-2 py-1 flex items-center justify-between w-full text-left text-light-text-secondary dark:text-dark-text-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider">Administration</span>
+            <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+          </button>
+          <div id="nav-admin" class="flex flex-col gap-0.5" hidden>
+            <a href="#integrations" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="plug" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Integrations</span>
+            </a>
+            <a href="#org-settings" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="building-2" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Organization Settings</span>
+            </a>
+            <a href="#billing" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="credit-card" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Billing &amp; Usage</span>
+            </a>
+            <a href="#dev-console" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded text-light-on-sidebar dark:text-dark-on-sidebar hover:bg-light-surface-variant dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <i data-lucide="terminal" class="w-4 h-4"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Developer Console</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <!-- User Profile Footer -->
+    <div class="p-3 border-t border-light-border dark:border-dark-border flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-8 h-8 rounded bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-border dark:border-dark-border flex items-center justify-center shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">EV</span>
+        </div>
+        <div class="flex flex-col min-w-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface truncate">Elena Vance</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary truncate">Chief Operating Officer</span>
+        </div>
+      </div>
+      <i data-lucide="more-vertical" class="w-4 h-4 text-light-text-secondary dark:text-dark-text-secondary shrink-0"></i>
+    </div>
+  </aside>
+
+  <!-- MAIN WORKSPACE -->
+  <div class="flex-1 min-w-0 flex flex-col">
+
+    <!-- GLOBAL TOP BAR -->
+    <header class="h-[52px] shrink-0 px-6 bg-light-surface dark:bg-dark-surface border-b border-light-border dark:border-dark-border flex items-center justify-between gap-4 sticky top-0 z-20">
+      <!-- Breadcrumb -->
+      <div class="flex items-center gap-2 min-w-0">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary">xWorkforce</span>
+        <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-light-text-secondary dark:text-dark-text-secondary"></i>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary">Overview</span>
+        <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-light-text-secondary dark:text-dark-text-secondary"></i>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Command Center</span>
+      </div>
+
+      <!-- Command Palette Trigger -->
+      <button id="cmd-palette-trigger" type="button" class="w-80 px-3 py-1.5 rounded bg-light-background dark:bg-dark-background border border-light-border dark:border-dark-border flex items-center justify-between text-light-text-secondary dark:text-dark-text-secondary hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+        <span class="flex items-center gap-2">
+          <i data-lucide="search" class="w-3.5 h-3.5"></i>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm">Search agents, workflows, traces...</span>
+        </span>
+        <kbd data-design-text-token="mono-sm" class="font-mono text-mono-sm px-1.5 py-0.5 rounded bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-border dark:border-dark-border">⌘K</kbd>
+      </button>
+
+      <!-- Global Controls -->
+      <div class="flex items-center gap-2">
+        <!-- Environment Selector -->
+        <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-border dark:border-dark-border">
+          <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface">Production</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">· Demo</span>
+        </div>
+
+        <!-- Time Range -->
+        <select aria-label="Time range" class="px-2.5 py-1 rounded bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-border dark:border-dark-border text-light-on-surface dark:text-dark-on-surface font-label text-label-sm focus:ring-1 focus:ring-dark-primary">
+          <option value="30d" selected>Last 30 days</option>
+          <option value="7d">Last 7 days</option>
+          <option value="24h">Last 24 hours</option>
+          <option value="90d">Quarter to date</option>
+        </select>
+
+        <!-- Pending Approvals Indicator -->
+        <a href="#attention-center" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-warning-container text-on-warning-container border border-warning/30 hover:opacity-90">
+          <i data-lucide="shield-alert" class="w-3.5 h-3.5"></i>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">4 Approvals</span>
+        </a>
+
+        <!-- Notifications & Theme Toggle & Help -->
+        <button id="theme-toggle-btn" type="button" aria-label="Toggle light or dark theme" class="w-8 h-8 rounded bg-transparent border border-light-border dark:border-dark-border flex items-center justify-center text-light-text-secondary dark:text-dark-text-secondary hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <i data-lucide="sun" class="w-4 h-4"></i>
+        </button>
+        <button type="button" aria-label="Notifications" class="w-8 h-8 rounded bg-transparent border border-light-border dark:border-dark-border flex items-center justify-center text-light-text-secondary dark:text-dark-text-secondary hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface relative">
+          <i data-lucide="bell" class="w-4 h-4"></i>
+        </button>
+        <button type="button" aria-label="Help and documentation" class="w-8 h-8 rounded bg-transparent border border-light-border dark:border-dark-border flex items-center justify-center text-light-text-secondary dark:text-dark-text-secondary hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <i data-lucide="help-circle" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="p-6 flex flex-col gap-6 max-w-[1680px] w-full mx-auto">
+
+      <!-- 5A. EXECUTIVE INTRODUCTION -->
+      <section class="flex flex-wrap items-start justify-between gap-4">
+        <div class="flex flex-col gap-1.5 max-w-2xl">
+          <div class="flex items-center gap-3">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-background dark:text-dark-on-background">Workforce Command Center</h1>
+            <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-success-container text-on-success-container border border-success/30">
+              <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">Live · Synced 12s ago</span>
+            </span>
+          </div>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-text-secondary dark:text-dark-text-secondary">
+            Real-time intelligence across your enterprise digital workforce.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+            Your digital workforce completed <span class="font-mono tabular-nums font-medium">12,486</span> workflows this month. <span class="text-warning font-medium">Four exceptions</span> require your attention.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-2 h-9 px-3.5 rounded bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-border dark:border-dark-border text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-variant dark:hover:bg-dark-surface-variant transition-colors duration-state-change">
+            <i data-lucide="shield-check" class="w-4 h-4 text-warning" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">View Approvals</span>
+            <span class="px-1.5 rounded bg-warning-container text-on-warning-container font-mono text-mono-sm tabular-nums">4</span>
+          </button>
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-2 h-9 px-3.5 rounded bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-border dark:border-dark-border text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-variant dark:hover:bg-dark-surface-variant transition-colors duration-state-change">
+            <i data-lucide="git-branch" class="w-4 h-4" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Create Workflow</span>
+          </button>
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-2 h-9 px-3.5 rounded border border-transparent bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:opacity-90 transition-opacity duration-state-change">
+            <i data-lucide="plus" class="w-4 h-4" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Deploy Agent</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 5B. EXECUTIVE PERFORMANCE STRIP -->
+      <section aria-label="Executive performance metrics" class="rounded-md bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border">
+        <div class="px-4 py-2 border-b border-light-border dark:border-dark-border flex items-center justify-between">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-text-secondary dark:text-dark-text-secondary">Executive Performance Strip · 30-Day Rolling</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">Demo Environment · Synthetic Data</span>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 divide-y md:divide-y-0 md:divide-x divide-light-border dark:divide-dark-border">
+          <!-- Metric 1 -->
+          <div class="p-4 flex flex-col gap-1">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Deployed Digital Employees</span>
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">48</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success tabular-nums">+6 MoM</span>
+            </div>
+          </div>
+          <!-- Metric 2 -->
+          <div class="p-4 flex flex-col gap-1">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Completed Workflows</span>
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">12,486</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success tabular-nums">+14.2%</span>
+            </div>
+          </div>
+          <!-- Metric 3 -->
+          <div class="p-4 flex flex-col gap-1">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Task Success Rate</span>
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">98.4%</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success tabular-nums">+0.6%</span>
+            </div>
+          </div>
+          <!-- Metric 4 -->
+          <div class="p-4 flex flex-col gap-1">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Est. Capacity Released</span>
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">2,840 hrs</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary tabular-nums">+310 hrs</span>
+            </div>
+          </div>
+          <!-- Metric 5 -->
+          <div class="p-4 flex flex-col gap-1">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">AI Operating Cost</span>
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">$12,400</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success tabular-nums">-4.1%</span>
+            </div>
+          </div>
+          <!-- Metric 6 -->
+          <div class="p-4 flex flex-col gap-1">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Est. Net Business Value</span>
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-secondary dark:text-dark-secondary tabular-nums">$71,800</span>
+              <svg width="48" height="18" viewBox="0 0 48 18" fill="none" aria-hidden="true">
+                <polyline points="1,15 10,13 19,14 28,9 37,6 47,2" stroke="#35D0BA" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></polyline>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5C. ENTERPRISE WORKFORCE MAP + 5D. LIVE INTELLIGENCE PANEL -->
+      <section class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-stretch">
+
+        <!-- 5C. Interactive Enterprise Workforce Map (8 cols) -->
+        <div class="xl:col-span-8 rounded-md bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border flex flex-col overflow-hidden">
+          <!-- Map Toolbar -->
+          <div class="px-4 py-3 border-b border-light-border dark:border-dark-border flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface">Enterprise Workforce Topology</h2>
+              <div class="inline-flex rounded bg-light-background dark:bg-dark-background border border-light-border dark:border-dark-border p-0.5">
+                <button type="button" data-map-tab="org" class="px-2.5 py-1 rounded-sm bg-light-surface-elevated dark:bg-dark-surface-elevated text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Organization Map</button>
+                <button type="button" data-map-tab="dir" class="px-2.5 py-1 rounded-sm text-light-text-secondary dark:text-dark-text-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-sm">Workforce Directory</button>
+                <button type="button" data-map-tab="graph" class="px-2.5 py-1 rounded-sm text-light-text-secondary dark:text-dark-text-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-sm">Workflow Graph</button>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <select aria-label="Filter by status" class="px-2.5 py-1 rounded bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-border dark:border-dark-border text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+                <option value="all">All States (48)</option>
+                <option value="executing">Executing (19)</option>
+                <option value="approval">Awaiting Approval (4)</option>
+                <option value="exception">Exceptions (2)</option>
+              </select>
+              <div class="inline-flex items-center rounded border border-light-border dark:border-dark-border bg-light-surface-elevated dark:bg-dark-surface-elevated">
+                <button type="button" aria-label="Zoom out" class="p-1.5 text-light-text-secondary dark:text-dark-text-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface"><i data-lucide="minus" class="w-3.5 h-3.5"></i></button>
+                <span data-design-text-token="mono-sm" class="px-2 font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary border-x border-light-border dark:border-dark-border tabular-nums">100%</span>
+                <button type="button" aria-label="Zoom in" class="p-1.5 text-light-text-secondary dark:text-dark-text-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface"><i data-lucide="plus" class="w-3.5 h-3.5"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Topology Canvas -->
+          <div class="relative flex-1 min-h-[460px] topology-grid bg-light-background/50 dark:bg-dark-background/70 p-5 flex flex-col justify-between">
+            <!-- SVG Connection Layer -->
+            <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 800 440" preserveAspectRatio="none" aria-hidden="true">
+              <!-- Lines from Center (400, 220) to 8 Department Anchors -->
+              <path d="M400 220 C300 220, 220 95, 130 85" stroke="#5E8BFF" stroke-opacity="0.45" stroke-width="1.5" fill="none" class="flow-line"></path>
+              <path d="M400 220 C400 140, 400 110, 400 72" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="1.5" fill="none" class="flow-line"></path>
+              <path d="M400 220 C500 220, 580 95, 670 85" stroke="#F87171" stroke-opacity="0.6" stroke-width="1.5" fill="none" class="flow-line"></path>
+              <path d="M400 220 C270 220, 200 220, 125 220" stroke="#35D0BA" stroke-opacity="0.5" stroke-width="1.5" fill="none" class="flow-line"></path>
+              <path d="M400 220 C530 220, 600 220, 675 220" stroke="#5E8BFF" stroke-opacity="0.45" stroke-width="1.5" fill="none" class="flow-line"></path>
+              <path d="M400 220 C300 220, 220 345, 130 355" stroke="#5E8BFF" stroke-opacity="0.45" stroke-width="1.5" fill="none" class="flow-line"></path>
+              <path d="M400 220 C400 300, 400 330, 400 368" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.5" fill="none"></path>
+              <path d="M400 220 C500 220, 580 345, 670 355" stroke="#35D0BA" stroke-opacity="0.5" stroke-width="1.5" fill="none" class="flow-line"></path>
+            </svg>
+
+            <!-- 3x3 Topology Grid -->
+            <div class="relative z-10 grid grid-cols-3 gap-4 items-center my-auto">
+
+              <!-- Row 1, Col 1: Data Engineering -->
+              <button type="button" data-agent-select="Data Reliability Engineer" data-agent-dept="Data Engineering" data-agent-status="Exception" data-agent-load="91%" class="text-left p-3 rounded-md bg-light-surface dark:bg-dark-surface border border-error/50 hover:border-error transition-colors duration-state-change">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Data Engineering</span>
+                  <span class="w-2 h-2 rounded-full bg-error"></span>
+                </div>
+                <div data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Data Reliability Eng.</div>
+                <div class="mt-1 flex items-center justify-between">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-error">Schema Incident</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">6 agents</span>
+                </div>
+              </button>
+
+              <!-- Row 1, Col 2: Human Resources -->
+              <button type="button" data-agent-select="Talent Acquisition Specialist" data-agent-dept="Human Resources" data-agent-status="Awaiting Approval" data-agent-load="68%" class="text-left p-3 rounded-md bg-light-surface dark:bg-dark-surface border border-warning/50 hover:border-warning transition-colors duration-state-change">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Human Resources</span>
+                  <span class="w-2 h-2 rounded-full bg-warning"></span>
+                </div>
+                <div data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Talent Acquisition Spec.</div>
+                <div class="mt-1 flex items-center justify-between">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-warning">Shortlist Gate</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">5 agents</span>
+                </div>
+              </button>
+
+              <!-- Row 1, Col 3: Finance -->
+              <button type="button" data-agent-select="Financial Reconciliation Analyst" data-agent-dept="Finance" data-agent-status="Awaiting Approval" data-agent-load="84%" class="text-left p-3 rounded-md bg-light-surface dark:bg-dark-surface border border-warning/50 hover:border-warning transition-colors duration-state-change">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Finance</span>
+                  <span class="w-2 h-2 rounded-full bg-warning"></span>
+                </div>
+                <div data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Reconciliation Analyst</div>
+                <div class="mt-1 flex items-center justify-between">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-warning">2 Exceptions</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">7 agents</span>
+                </div>
+              </button>
+
+              <!-- Row 2, Col 1: Customer Operations -->
+              <button type="button" data-agent-select="Customer Experience Representative" data-agent-dept="Customer Operations" data-agent-status="Executing" data-agent-load="76%" class="text-left p-3 rounded-md bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Customer Operations</span>
+                  <span class="w-2 h-2 rounded-full bg-success"></span>
+                </div>
+                <div data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">CX Representative</div>
+                <div class="mt-1 flex items-center justify-between">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">Executing (14)</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">8 agents</span>
+                </div>
+              </button>
+
+              <!-- Row 2, Col 2: CENTRAL ORCHESTRATION LAYER -->
+              <div class="p-4 rounded-lg bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-primary dark:border-dark-primary flex flex-col items-center text-center gap-1.5">
+                <div class="w-8 h-8 rounded bg-light-primary-container dark:bg-dark-primary-container flex items-center justify-center text-light-primary dark:text-dark-primary">
+                  <i data-lucide="cpu" class="w-4 h-4"></i>
+                </div>
+                <div data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface">xWorkforce Core</div>
+                <div data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary">Orchestration Layer</div>
+                <div class="flex items-center gap-2 mt-1">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary tabular-nums">48 Active</span>
+                  <span class="text-light-text-secondary dark:text-dark-text-secondary">·</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success tabular-nums">98.4% SLA</span>
+                </div>
+              </div>
+
+              <!-- Row 2, Col 3: Sales -->
+              <button type="button" data-agent-select="Sales Qualification Specialist" data-agent-dept="Sales" data-agent-status="Active" data-agent-load="62%" class="text-left p-3 rounded-md bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Sales</span>
+                  <span class="w-2 h-2 rounded-full bg-success"></span>
+                </div>
+                <div data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Sales Qualification</div>
+                <div class="mt-1 flex items-center justify-between">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">Voice + CRM</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">6 agents</span>
+                </div>
+              </button>
+
+              <!-- Row 3, Col 1: IT Operations -->
+              <button type="button" data-agent-select="IT Operations Engineer" data-agent-dept="IT Operations" data-agent-status="Executing" data-agent-load="54%" class="text-left p-3 rounded-md bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">IT Operations</span>
+                  <span class="w-2 h-2 rounded-full bg-light-primary dark:bg-dark-primary"></span>
+                </div>
+                <div data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">IT Operations Eng.</div>
+                <div class="mt-1 flex items-center justify-between">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">Triage Active</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">5 agents</span>
+                </div>
+              </button>
+
+              <!-- Row 3, Col 2: Compliance -->
+              <button type="button" data-agent-select="Compliance Investigator" data-agent-dept="Compliance" data-agent-status="Active" data-agent-load="41%" class="text-left p-3 rounded-md bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Compliance</span>
+                  <span class="w-2 h-2 rounded-full bg-success"></span>
+                </div>
+                <div data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Compliance Investigator</div>
+                <div class="mt-1 flex items-center justify-between">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success">Policy Guard</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">5 agents</span>
+                </div>
+              </button>
+
+              <!-- Row 3, Col 3: Document Operations -->
+              <button type="button" data-agent-select="Document Intelligence Analyst" data-agent-dept="Document Operations" data-agent-status="Executing" data-agent-load="79%" class="text-left p-3 rounded-md bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Document Operations</span>
+                  <span class="w-2 h-2 rounded-full bg-light-secondary dark:bg-dark-secondary"></span>
+                </div>
+                <div data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Doc Intelligence Analyst</div>
+                <div class="mt-1 flex items-center justify-between">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">28 Claims Validated</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">6 agents</span>
+                </div>
+              </button>
+
+            </div>
+
+            <!-- Topology Legend -->
+            <div class="relative z-10 mt-4 pt-3 border-t border-light-border dark:border-dark-border flex flex-wrap items-center justify-between gap-3">
+              <div class="flex flex-wrap items-center gap-4">
+                <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary"><span class="w-2 h-2 rounded-full bg-success"></span>Active</span>
+                <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary"><span class="w-2 h-2 rounded-full bg-light-primary dark:bg-dark-primary"></span>Executing</span>
+                <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary"><span class="w-2 h-2 rounded-full bg-warning"></span>Awaiting Approval</span>
+                <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary"><span class="w-2 h-2 rounded-full bg-error"></span>Exception</span>
+                <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary"><span class="w-2 h-2 rounded-full bg-light-text-muted dark:bg-dark-text-muted"></span>Idle</span>
+              </div>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary">Select any node to inspect runtime trace</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5D. LIVE INTELLIGENCE AND ACTIVITY PANEL (4 cols) -->
+        <div class="xl:col-span-4 rounded-md bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border flex flex-col">
+          <div class="px-4 py-3 border-b border-light-border dark:border-dark-border flex items-center justify-between gap-2">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface">Live Intelligence</h2>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">Stream · 7 events</span>
+          </div>
+
+          <!-- Filter Tabs -->
+          <div class="px-3 py-2 border-b border-light-border dark:border-dark-border flex items-center gap-1 overflow-x-auto">
+            <button type="button" data-feed-filter="all" class="px-2 py-1 rounded bg-light-surface-elevated dark:bg-dark-surface-elevated text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">All</button>
+            <button type="button" data-feed-filter="executions" class="px-2 py-1 rounded text-light-text-secondary dark:text-dark-text-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-sm">Executions</button>
+            <button type="button" data-feed-filter="approvals" class="px-2 py-1 rounded text-light-text-secondary dark:text-dark-text-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-sm">Approvals</button>
+            <button type="button" data-feed-filter="errors" class="px-2 py-1 rounded text-light-text-secondary dark:text-dark-text-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-sm">Errors</button>
+            <button type="button" data-feed-filter="security" class="px-2 py-1 rounded text-light-text-secondary dark:text-dark-text-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-sm">Security</button>
+          </div>
+
+          <!-- Timeline Feed -->
+          <div class="divide-y divide-light-border dark:divide-dark-border overflow-y-auto flex-1">
+            <!-- Event 1 -->
+            <div class="p-3.5 hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Data Reliability Agent</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">14:22:08</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary">Diagnosed a failed production pipeline (schema drift on <span class="font-mono">orders_v3</span>).</p>
+              <div class="mt-2 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-1.5 py-0.5 rounded bg-error-container text-on-error-container font-label text-label-sm">Exception</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">WF-9482 · Data Eng</span>
+                </div>
+                <button type="button" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Inspect</button>
+              </div>
+            </div>
+
+            <!-- Event 2 -->
+            <div class="p-3.5 hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Recruitment Agent</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">14:19:41</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary">Prepared a candidate shortlist (6 finalists) for human review.</p>
+              <div class="mt-2 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-1.5 py-0.5 rounded bg-warning-container text-on-warning-container font-label text-label-sm">Approval</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">WF-9479 · HR</span>
+                </div>
+                <button type="button" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Review</button>
+              </div>
+            </div>
+
+            <!-- Event 3 -->
+            <div class="p-3.5 hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Finance Agent</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">14:14:12</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary">Identified a $42,100 reconciliation exception on SAP ledger #402.</p>
+              <div class="mt-2 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-1.5 py-0.5 rounded bg-warning-container text-on-warning-container font-label text-label-sm">Approval</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">WF-9471 · Finance</span>
+                </div>
+                <button type="button" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Inspect</button>
+              </div>
+            </div>
+
+            <!-- Event 4 -->
+            <div class="p-3.5 hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Voice Agent</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">14:09:55</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary">Qualified inbound enterprise inquiry and booked executive demo.</p>
+              <div class="mt-2 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-1.5 py-0.5 rounded bg-success-container text-on-success-container font-label text-label-sm">Completed</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">WF-9464 · Sales</span>
+                </div>
+                <button type="button" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Trace</button>
+              </div>
+            </div>
+
+            <!-- Event 5 -->
+            <div class="p-3.5 hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Document Agent</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">14:02:19</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary">Validated 28 insurance claim documents at 99.1% field confidence.</p>
+              <div class="mt-2 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-1.5 py-0.5 rounded bg-success-container text-on-success-container font-label text-label-sm">Completed</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">WF-9458 · Docs</span>
+                </div>
+                <button type="button" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Trace</button>
+              </div>
+            </div>
+
+            <!-- Event 6 -->
+            <div class="p-3.5 hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Customer Support Agent</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">13:51:04</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary">Escalated Tier-3 billing dispute to human supervisor with full context.</p>
+              <div class="mt-2 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-1.5 py-0.5 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm">Escalated</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">WF-9442 · Support</span>
+                </div>
+                <button type="button" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Inspect</button>
+              </div>
+            </div>
+
+            <!-- Event 7 -->
+            <div class="p-3.5 hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Governance Policy</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">13:44:30</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary">Blocked unauthorized bulk PII export attempt by sandbox agent.</p>
+              <div class="mt-2 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-1.5 py-0.5 rounded bg-error-container text-on-error-container font-label text-label-sm">Blocked</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">POL-108 · Compliance</span>
+                </div>
+                <button type="button" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Audit</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- 5E. WORKFORCE PERFORMANCE AND ECONOMICS -->
+      <section class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-stretch">
+        <!-- Economics Chart (8 cols) -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="xl:col-span-8 rounded-md bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border p-5 flex flex-col gap-4">
+          <header class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface">Workforce Performance &amp; Economics</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary">Estimated business value vs. validated financial savings and AI operating spend</p>
+            </div>
+            <div class="inline-flex rounded bg-light-background dark:bg-dark-background border border-light-border dark:border-dark-border p-0.5">
+              <button type="button" class="px-2.5 py-1 rounded-sm text-light-text-secondary dark:text-dark-text-secondary font-label text-label-sm">Daily</button>
+              <button type="button" class="px-2.5 py-1 rounded-sm text-light-text-secondary dark:text-dark-text-secondary font-label text-label-sm">Weekly</button>
+              <button type="button" class="px-2.5 py-1 rounded-sm bg-light-surface-elevated dark:bg-dark-surface-elevated text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Monthly</button>
+              <button type="button" class="px-2.5 py-1 rounded-sm text-light-text-secondary dark:text-dark-text-secondary font-label text-label-sm">Quarterly</button>
+            </div>
+          </header>
+
+          <!-- Legend -->
+          <div class="flex flex-wrap items-center gap-5">
+            <span class="inline-flex items-center gap-2 font-label text-label-sm text-light-on-surface dark:text-dark-on-surface">
+              <span class="w-3 h-0.5 bg-light-primary dark:bg-dark-primary"></span>
+              Estimated Business Value ($84,200)
+            </span>
+            <span class="inline-flex items-center gap-2 font-label text-label-sm text-light-on-surface dark:text-dark-on-surface">
+              <span class="w-3 h-0.5 bg-light-secondary dark:bg-dark-secondary"></span>
+              Validated Financial Savings ($52,400)
+            </span>
+            <span class="inline-flex items-center gap-2 font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">
+              <span class="w-3 h-0.5 border-t border-dashed border-dark-text-secondary"></span>
+              AI Operating Cost ($12,400)
+            </span>
+          </div>
+
+          <!-- Clean Fintech SVG Chart -->
+          <div class="w-full h-52">
+            <svg viewBox="0 0 720 190" class="w-full h-full overflow-visible" aria-label="Workforce economics chart">
+              <g stroke="#252B37" stroke-width="1">
+                <line x1="40" y1="20" x2="710" y2="20"></line>
+                <line x1="40" y1="60" x2="710" y2="60"></line>
+                <line x1="40" y1="100" x2="710" y2="100"></line>
+                <line x1="40" y1="140" x2="710" y2="140"></line>
+                <line x1="40" y1="170" x2="710" y2="170"></line>
+              </g>
+              <g fill="#A0A9B8" font-family="Source Code Pro, monospace" font-size="11">
+                <text x="0" y="24">$90k</text>
+                <text x="0" y="64">$60k</text>
+                <text x="0" y="104">$30k</text>
+                <text x="0" y="144">$15k</text>
+                <text x="0" y="174">$0</text>
+                <text x="50" y="188">Jul</text>
+                <text x="160" y="188">Aug</text>
+                <text x="270" y="188">Sep</text>
+                <text x="380" y="188">Oct</text>
+                <text x="490" y="188">Nov</text>
+                <text x="610" y="188">Dec</text>
+              </g>
+              <!-- Estimated Business Value Area -->
+              <path d="M50,132 L160,118 L270,96 L380,74 L490,48 L620,26 L700,22 L700,170 L50,170 Z" fill="#5E8BFF" fill-opacity="0.08"></path>
+              <polyline points="50,132 160,118 270,96 380,74 490,48 620,26 700,22" fill="none" stroke="#5E8BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+              <!-- Validated Financial Savings -->
+              <polyline points="50,145 160,136 270,121 380,104 490,82 620,66 700,60" fill="none" stroke="#35D0BA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+              <!-- AI Operating Cost -->
+              <polyline points="50,158 160,156 270,154 380,151 490,149 620,148 700,146" fill="none" stroke="#A0A9B8" stroke-width="1.5" stroke-dasharray="4 4"></polyline>
+            </svg>
+          </div>
+
+          <!-- 5 Unit Economics Metrics -->
+          <div class="pt-3 border-t border-light-border dark:border-dark-border grid grid-cols-2 sm:grid-cols-5 gap-4">
+            <div>
+              <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Cost / Workflow</div>
+              <div data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums">$0.99</div>
+            </div>
+            <div>
+              <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Human Intervention</div>
+              <div data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums">3.8%</div>
+            </div>
+            <div>
+              <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Task Completion</div>
+              <div data-design-text-token="mono-md" class="font-mono text-mono-md text-success tabular-nums">98.4%</div>
+            </div>
+            <div>
+              <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Avg. Execution</div>
+              <div data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums">14.2s</div>
+            </div>
+            <div>
+              <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Value-to-Cost Ratio</div>
+              <div data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary dark:text-dark-secondary tabular-nums">5.8x</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Department Utilization (4 cols) -->
+        <article class="xl:col-span-4 rounded-md bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border p-5 flex flex-col justify-between gap-4">
+          <div>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface">Department Utilization</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary">Active capacity &amp; workflow share</p>
+          </div>
+          <div class="flex flex-col gap-3">
+            <div class="flex flex-col gap-1">
+              <div class="flex justify-between text-label-sm font-label">
+                <span class="text-light-on-surface dark:text-dark-on-surface">Data Engineering</span>
+                <span class="font-mono text-light-text-secondary dark:text-dark-text-secondary tabular-nums">91%</span>
+              </div>
+              <div class="h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-light-primary dark:bg-dark-primary w-[91%]"></div></div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <div class="flex justify-between text-label-sm font-label">
+                <span class="text-light-on-surface dark:text-dark-on-surface">Finance</span>
+                <span class="font-mono text-light-text-secondary dark:text-dark-text-secondary tabular-nums">84%</span>
+              </div>
+              <div class="h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-light-primary dark:bg-dark-primary w-[84%]"></div></div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <div class="flex justify-between text-label-sm font-label">
+                <span class="text-light-on-surface dark:text-dark-on-surface">Document Operations</span>
+                <span class="font-mono text-light-text-secondary dark:text-dark-text-secondary tabular-nums">79%</span>
+              </div>
+              <div class="h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-light-secondary dark:bg-dark-secondary w-[79%]"></div></div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <div class="flex justify-between text-label-sm font-label">
+                <span class="text-light-on-surface dark:text-dark-on-surface">Customer Operations</span>
+                <span class="font-mono text-light-text-secondary dark:text-dark-text-secondary tabular-nums">76%</span>
+              </div>
+              <div class="h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-light-secondary dark:bg-dark-secondary w-[76%]"></div></div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <div class="flex justify-between text-label-sm font-label">
+                <span class="text-light-on-surface dark:text-dark-on-surface">Human Resources</span>
+                <span class="font-mono text-light-text-secondary dark:text-dark-text-secondary tabular-nums">68%</span>
+              </div>
+              <div class="h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-light-primary dark:bg-dark-primary w-[68%]"></div></div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <div class="flex justify-between text-label-sm font-label">
+                <span class="text-light-on-surface dark:text-dark-on-surface">Sales Intelligence</span>
+                <span class="font-mono text-light-text-secondary dark:text-dark-text-secondary tabular-nums">62%</span>
+              </div>
+              <div class="h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-light-primary dark:bg-dark-primary w-[62%]"></div></div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <div class="flex justify-between text-label-sm font-label">
+                <span class="text-light-on-surface dark:text-dark-on-surface">IT Operations</span>
+                <span class="font-mono text-light-text-secondary dark:text-dark-text-secondary tabular-nums">54%</span>
+              </div>
+              <div class="h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-light-text-secondary dark:bg-dark-text-secondary w-[54%]"></div></div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <div class="flex justify-between text-label-sm font-label">
+                <span class="text-light-on-surface dark:text-dark-on-surface">Compliance</span>
+                <span class="font-mono text-light-text-secondary dark:text-dark-text-secondary tabular-nums">41%</span>
+              </div>
+              <div class="h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-success w-[41%]"></div></div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 5F. OPERATIONAL ATTENTION CENTER -->
+      <section id="attention-center" class="flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-background dark:text-dark-on-background">Operational Attention Center</h2>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary">Actionable governance &amp; runtime items</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-border dark:border-dark-border p-4 flex flex-col justify-between gap-3">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="px-2 py-0.5 rounded bg-warning-container text-on-warning-container font-label text-label-sm">High Priority</span>
+                <span class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">4 items</span>
+              </div>
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">4 pending high-priority approvals</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary mt-1">SAP ledger write-off &amp; HR finalist release gates.</p>
+            </div>
+            <div class="flex items-center gap-2 pt-2 border-t border-light-border dark:border-dark-border">
+              <button type="button" class="px-2.5 py-1 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm">Review &amp; Approve</button>
+              <button type="button" class="px-2.5 py-1 rounded bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Escalate</button>
+            </div>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-border dark:border-dark-border p-4 flex flex-col justify-between gap-3">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="px-2 py-0.5 rounded bg-error-container text-on-error-container font-label text-label-sm">Runtime Error</span>
+                <span class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">2 runs</span>
+              </div>
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">2 workflow execution failures</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary mt-1">Snowflake schema mismatch in <span class="font-mono">orders_v3</span>.</p>
+            </div>
+            <div class="flex items-center gap-2 pt-2 border-t border-light-border dark:border-dark-border">
+              <button type="button" class="px-2.5 py-1 rounded bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Inspect Root Cause</button>
+              <button type="button" class="px-2.5 py-1 rounded bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Retry</button>
+            </div>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-border dark:border-dark-border p-4 flex flex-col justify-between gap-3">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="px-2 py-0.5 rounded bg-warning-container text-on-warning-container font-label text-label-sm">FinOps Cap</span>
+                <span class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">92% used</span>
+              </div>
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">1 agent approaching monthly budget</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary mt-1">Document Intelligence Analyst at $2,208 / $2,400.</p>
+            </div>
+            <div class="flex items-center gap-2 pt-2 border-t border-light-border dark:border-dark-border">
+              <button type="button" class="px-2.5 py-1 rounded bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Adjust Cap</button>
+              <button type="button" class="px-2.5 py-1 rounded bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Pause</button>
+            </div>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-border dark:border-dark-border p-4 flex flex-col justify-between gap-3">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="px-2 py-0.5 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm">Governance</span>
+                <span class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">Due 48h</span>
+              </div>
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">3 upcoming evaluation reviews</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary mt-1">Quarterly fairness &amp; accuracy benchmarks ready.</p>
+            </div>
+            <div class="flex items-center gap-2 pt-2 border-t border-light-border dark:border-dark-border">
+              <button type="button" class="px-2.5 py-1 rounded bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Open Evals</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5G. DIGITAL WORKFORCE DIRECTORY -->
+      <section class="rounded-md bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border flex flex-col">
+        <!-- Table Toolbar -->
+        <div class="px-4 py-3 border-b border-light-border dark:border-dark-border flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface">Digital Workforce Directory</h2>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary tabular-nums">Showing 9 of 48 agents</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="relative">
+              <i data-lucide="search" class="w-3.5 h-3.5 text-light-text-secondary dark:text-dark-text-secondary absolute left-2.5 top-1/2 -translate-y-1/2"></i>
+              <input id="directory-search" type="search" placeholder="Filter agents..." class="pl-8 pr-3 py-1 rounded bg-light-background dark:bg-dark-background border border-light-border dark:border-dark-border text-light-on-surface dark:text-dark-on-surface font-body text-body-sm focus:ring-1 focus:ring-dark-primary">
+            </div>
+            <select aria-label="Saved views" class="px-2.5 py-1 rounded bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-border dark:border-dark-border text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+              <option>View: All Deployed</option>
+              <option>View: Needs Attention</option>
+              <option>View: Top Cost Drivers</option>
+            </select>
+            <button type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-border dark:border-dark-border text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+              <i data-lucide="columns-3" class="w-3.5 h-3.5"></i>
+              <span>Columns</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Table -->
+        <div data-component-id="table-selectable" data-component-type="table" data-component-variant="selectable" class="w-full overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-elevated dark:bg-dark-surface-elevated border-b border-light-border dark:border-dark-border">
+              <tr>
+                <th scope="col" class="w-10 px-4 py-2.5"><input type="checkbox" aria-label="Select all agents" class="rounded-sm bg-light-surface dark:bg-dark-surface border-light-border dark:border-dark-border text-light-primary dark:text-dark-primary"></th>
+                <th scope="col" class="px-4 py-2.5 font-label text-label-md text-light-text-secondary dark:text-dark-text-secondary">Digital Employee</th>
+                <th scope="col" class="px-4 py-2.5 font-label text-label-md text-light-text-secondary dark:text-dark-text-secondary">Department</th>
+                <th scope="col" class="px-4 py-2.5 font-label text-label-md text-light-text-secondary dark:text-dark-text-secondary">Status</th>
+                <th scope="col" class="px-4 py-2.5 font-label text-label-md text-light-text-secondary dark:text-dark-text-secondary">Workload</th>
+                <th scope="col" class="px-4 py-2.5 text-right font-label text-label-md text-light-text-secondary dark:text-dark-text-secondary">Tasks</th>
+                <th scope="col" class="px-4 py-2.5 text-right font-label text-label-md text-light-text-secondary dark:text-dark-text-secondary">Success</th>
+                <th scope="col" class="px-4 py-2.5 text-right font-label text-label-md text-light-text-secondary dark:text-dark-text-secondary">Intervention</th>
+                <th scope="col" class="px-4 py-2.5 text-right font-label text-label-md text-light-text-secondary dark:text-dark-text-secondary">Monthly Cost</th>
+                <th scope="col" class="px-4 py-2.5 font-label text-label-md text-light-text-secondary dark:text-dark-text-secondary">Last Activity</th>
+                <th scope="col" class="px-4 py-2.5 text-right font-label text-label-md text-light-text-secondary dark:text-dark-text-secondary">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="directory-tbody" class="divide-y divide-light-border dark:divide-dark-border">
+              <tr class="hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated transition-colors duration-state-change">
+                <td class="px-4 py-3"><input type="checkbox" aria-label="Select Data Reliability Engineer" class="rounded-sm bg-light-surface dark:bg-dark-surface border-light-border dark:border-dark-border"></td>
+                <td class="px-4 py-3">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-7 h-7 rounded bg-error-container text-on-error-container flex items-center justify-center shrink-0"><i data-lucide="hexagon" class="w-4 h-4"></i></span>
+                    <div>
+                      <div class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Data Reliability Engineer</div>
+                      <div class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">AGT-DE-01 · Pipeline Ops</div>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-4 py-3 font-body text-body-md text-light-text-secondary dark:text-dark-text-secondary">Data Engineering</td>
+                <td class="px-4 py-3"><span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-error-container text-on-error-container font-label text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-error"></span>Exception</span></td>
+                <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-16 h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-error w-[91%]"></div></div><span class="font-mono text-mono-sm tabular-nums">91%</span></div></td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">2,140</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">97.8%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">4.2%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">$1,840</td>
+                <td class="px-4 py-3 font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">12s ago</td>
+                <td class="px-4 py-3 text-right"><button type="button" data-agent-select="Data Reliability Engineer" data-agent-dept="Data Engineering" data-agent-status="Exception" data-agent-load="91%" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Inspect</button></td>
+              </tr>
+
+              <tr class="hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated transition-colors duration-state-change">
+                <td class="px-4 py-3"><input type="checkbox" aria-label="Select Talent Acquisition Specialist" class="rounded-sm bg-light-surface dark:bg-dark-surface border-light-border dark:border-dark-border"></td>
+                <td class="px-4 py-3">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-7 h-7 rounded bg-warning-container text-on-warning-container flex items-center justify-center shrink-0"><i data-lucide="diamond" class="w-4 h-4"></i></span>
+                    <div>
+                      <div class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Talent Acquisition Specialist</div>
+                      <div class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">AGT-HR-04 · xRecruit</div>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-4 py-3 font-body text-body-md text-light-text-secondary dark:text-dark-text-secondary">Human Resources</td>
+                <td class="px-4 py-3"><span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-warning-container text-on-warning-container font-label text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-warning"></span>Approval</span></td>
+                <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-16 h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-warning w-[68%]"></div></div><span class="font-mono text-mono-sm tabular-nums">68%</span></div></td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">1,420</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">99.1%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">6.5%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">$1,120</td>
+                <td class="px-4 py-3 font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">3m ago</td>
+                <td class="px-4 py-3 text-right"><button type="button" data-agent-select="Talent Acquisition Specialist" data-agent-dept="Human Resources" data-agent-status="Awaiting Approval" data-agent-load="68%" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Inspect</button></td>
+              </tr>
+
+              <tr class="hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated transition-colors duration-state-change">
+                <td class="px-4 py-3"><input type="checkbox" aria-label="Select Customer Experience Representative" class="rounded-sm bg-light-surface dark:bg-dark-surface border-light-border dark:border-dark-border"></td>
+                <td class="px-4 py-3">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-7 h-7 rounded bg-success-container text-on-success-container flex items-center justify-center shrink-0"><i data-lucide="circle-dot" class="w-4 h-4"></i></span>
+                    <div>
+                      <div class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Customer Experience Representative</div>
+                      <div class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">AGT-CX-02 · xSupport</div>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-4 py-3 font-body text-body-md text-light-text-secondary dark:text-dark-text-secondary">Customer Operations</td>
+                <td class="px-4 py-3"><span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-success-container text-on-success-container font-label text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-success"></span>Executing</span></td>
+                <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-16 h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-light-secondary dark:bg-dark-secondary w-[76%]"></div></div><span class="font-mono text-mono-sm tabular-nums">76%</span></div></td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">3,890</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">98.6%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">3.1%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">$1,960</td>
+                <td class="px-4 py-3 font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">24s ago</td>
+                <td class="px-4 py-3 text-right"><button type="button" data-agent-select="Customer Experience Representative" data-agent-dept="Customer Operations" data-agent-status="Executing" data-agent-load="76%" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Inspect</button></td>
+              </tr>
+
+              <tr class="hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated transition-colors duration-state-change">
+                <td class="px-4 py-3"><input type="checkbox" aria-label="Select Financial Reconciliation Analyst" class="rounded-sm bg-light-surface dark:bg-dark-surface border-light-border dark:border-dark-border"></td>
+                <td class="px-4 py-3">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-7 h-7 rounded bg-warning-container text-on-warning-container flex items-center justify-center shrink-0"><i data-lucide="triangle" class="w-4 h-4"></i></span>
+                    <div>
+                      <div class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Financial Reconciliation Analyst</div>
+                      <div class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">AGT-FN-03 · xFinance</div>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-4 py-3 font-body text-body-md text-light-text-secondary dark:text-dark-text-secondary">Finance</td>
+                <td class="px-4 py-3"><span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-warning-container text-on-warning-container font-label text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-warning"></span>Approval</span></td>
+                <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-16 h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-warning w-[84%]"></div></div><span class="font-mono text-mono-sm tabular-nums">84%</span></div></td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">1,640</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">99.4%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">2.8%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">$1,540</td>
+                <td class="px-4 py-3 font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">8m ago</td>
+                <td class="px-4 py-3 text-right"><button type="button" data-agent-select="Financial Reconciliation Analyst" data-agent-dept="Finance" data-agent-status="Awaiting Approval" data-agent-load="84%" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Inspect</button></td>
+              </tr>
+
+              <tr class="hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated transition-colors duration-state-change">
+                <td class="px-4 py-3"><input type="checkbox" aria-label="Select Enterprise Knowledge Specialist" class="rounded-sm bg-light-surface dark:bg-dark-surface border-light-border dark:border-dark-border"></td>
+                <td class="px-4 py-3">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-7 h-7 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-primary dark:text-dark-primary flex items-center justify-center shrink-0"><i data-lucide="square" class="w-4 h-4"></i></span>
+                    <div>
+                      <div class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Enterprise Knowledge Specialist</div>
+                      <div class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">AGT-KN-01 · xKnowledge</div>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-4 py-3 font-body text-body-md text-light-text-secondary dark:text-dark-text-secondary">Operations</td>
+                <td class="px-4 py-3"><span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-success-container text-on-success-container font-label text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-success"></span>Active</span></td>
+                <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-16 h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-light-primary dark:bg-dark-primary w-[52%]"></div></div><span class="font-mono text-mono-sm tabular-nums">52%</span></div></td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">980</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">98.9%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">1.9%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">$890</td>
+                <td class="px-4 py-3 font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">5m ago</td>
+                <td class="px-4 py-3 text-right"><button type="button" data-agent-select="Enterprise Knowledge Specialist" data-agent-dept="Operations" data-agent-status="Active" data-agent-load="52%" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Inspect</button></td>
+              </tr>
+
+              <tr class="hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated transition-colors duration-state-change">
+                <td class="px-4 py-3"><input type="checkbox" aria-label="Select Document Intelligence Analyst" class="rounded-sm bg-light-surface dark:bg-dark-surface border-light-border dark:border-dark-border"></td>
+                <td class="px-4 py-3">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-7 h-7 rounded bg-light-secondary-container dark:bg-dark-secondary-container text-light-secondary dark:text-dark-secondary flex items-center justify-center shrink-0"><i data-lucide="pentagon" class="w-4 h-4"></i></span>
+                    <div>
+                      <div class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Document Intelligence Analyst</div>
+                      <div class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">AGT-DC-05 · xDocs</div>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-4 py-3 font-body text-body-md text-light-text-secondary dark:text-dark-text-secondary">Document Operations</td>
+                <td class="px-4 py-3"><span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-success-container text-on-success-container font-label text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-success"></span>Executing</span></td>
+                <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-16 h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-light-secondary dark:bg-dark-secondary w-[79%]"></div></div><span class="font-mono text-mono-sm tabular-nums">79%</span></div></td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">1,210</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">99.1%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">2.4%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">$2,208</td>
+                <td class="px-4 py-3 font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">1m ago</td>
+                <td class="px-4 py-3 text-right"><button type="button" data-agent-select="Document Intelligence Analyst" data-agent-dept="Document Operations" data-agent-status="Executing" data-agent-load="79%" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Inspect</button></td>
+              </tr>
+
+              <tr class="hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated transition-colors duration-state-change">
+                <td class="px-4 py-3"><input type="checkbox" aria-label="Select Sales Qualification Specialist" class="rounded-sm bg-light-surface dark:bg-dark-surface border-light-border dark:border-dark-border"></td>
+                <td class="px-4 py-3">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-7 h-7 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-primary dark:text-dark-primary flex items-center justify-center shrink-0"><i data-lucide="octagon" class="w-4 h-4"></i></span>
+                    <div>
+                      <div class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Sales Qualification Specialist</div>
+                      <div class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">AGT-SL-02 · xSales</div>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-4 py-3 font-body text-body-md text-light-text-secondary dark:text-dark-text-secondary">Sales</td>
+                <td class="px-4 py-3"><span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-success-container text-on-success-container font-label text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-success"></span>Active</span></td>
+                <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-16 h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-light-primary dark:bg-dark-primary w-[62%]"></div></div><span class="font-mono text-mono-sm tabular-nums">62%</span></div></td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">546</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">96.8%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">5.1%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">$940</td>
+                <td class="px-4 py-3 font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">11m ago</td>
+                <td class="px-4 py-3 text-right"><button type="button" data-agent-select="Sales Qualification Specialist" data-agent-dept="Sales" data-agent-status="Active" data-agent-load="62%" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Inspect</button></td>
+              </tr>
+
+              <tr class="hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated transition-colors duration-state-change">
+                <td class="px-4 py-3"><input type="checkbox" aria-label="Select IT Operations Engineer" class="rounded-sm bg-light-surface dark:bg-dark-surface border-light-border dark:border-dark-border"></td>
+                <td class="px-4 py-3">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-7 h-7 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-primary dark:text-dark-primary flex items-center justify-center shrink-0"><i data-lucide="box" class="w-4 h-4"></i></span>
+                    <div>
+                      <div class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">IT Operations Engineer</div>
+                      <div class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">AGT-IT-03 · xIT</div>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-4 py-3 font-body text-body-md text-light-text-secondary dark:text-dark-text-secondary">IT Operations</td>
+                <td class="px-4 py-3"><span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-success-container text-on-success-container font-label text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-success"></span>Executing</span></td>
+                <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-16 h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-light-primary dark:bg-dark-primary w-[54%]"></div></div><span class="font-mono text-mono-sm tabular-nums">54%</span></div></td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">412</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">97.5%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">4.0%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">$1,100</td>
+                <td class="px-4 py-3 font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">19m ago</td>
+                <td class="px-4 py-3 text-right"><button type="button" data-agent-select="IT Operations Engineer" data-agent-dept="IT Operations" data-agent-status="Executing" data-agent-load="54%" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Inspect</button></td>
+              </tr>
+
+              <tr class="hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated transition-colors duration-state-change">
+                <td class="px-4 py-3"><input type="checkbox" aria-label="Select Compliance Investigator" class="rounded-sm bg-light-surface dark:bg-dark-surface border-light-border dark:border-dark-border"></td>
+                <td class="px-4 py-3">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-7 h-7 rounded bg-success-container text-on-success-container flex items-center justify-center shrink-0"><i data-lucide="shield" class="w-4 h-4"></i></span>
+                    <div>
+                      <div class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Compliance Investigator</div>
+                      <div class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">AGT-CM-01 · xControl</div>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-4 py-3 font-body text-body-md text-light-text-secondary dark:text-dark-text-secondary">Compliance</td>
+                <td class="px-4 py-3"><span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-success-container text-on-success-container font-label text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-success"></span>Active</span></td>
+                <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-16 h-1.5 rounded-full bg-light-surface-variant dark:bg-dark-surface-variant overflow-hidden"><div class="h-full bg-success w-[41%]"></div></div><span class="font-mono text-mono-sm tabular-nums">41%</span></div></td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">248</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">99.8%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">1.2%</td>
+                <td class="px-4 py-3 text-right font-mono text-mono-md tabular-nums">$802</td>
+                <td class="px-4 py-3 font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">27m ago</td>
+                <td class="px-4 py-3 text-right"><button type="button" data-agent-select="Compliance Investigator" data-agent-dept="Compliance" data-agent-status="Active" data-agent-load="41%" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Inspect</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Pagination Footer -->
+        <div class="px-4 py-3 border-t border-light-border dark:border-dark-border flex items-center justify-between">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary">Page 1 of 6 · 48 total digital employees</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" disabled class="px-2.5 py-1 rounded border border-light-border dark:border-dark-border text-light-text-secondary dark:text-dark-text-secondary opacity-40 font-label text-label-sm">Previous</button>
+            <button type="button" class="px-2.5 py-1 rounded border border-light-border dark:border-dark-border bg-light-surface-elevated dark:bg-dark-surface-elevated text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">Next</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+</div>
+
+<!-- CONTEXTUAL AGENT DETAILS DRAWER -->
+<aside id="agent-drawer" hidden class="fixed inset-y-0 right-0 w-96 bg-light-surface dark:bg-dark-surface border-l border-light-border dark:border-dark-border z-40 flex flex-col justify-between p-5">
+  <div class="flex flex-col gap-4">
+    <div class="flex items-start justify-between gap-2 pb-3 border-b border-light-border dark:border-dark-border">
+      <div>
+        <h3 id="drawer-agent-name" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Data Reliability Engineer</h3>
+        <p id="drawer-agent-dept" class="font-body text-body-sm text-light-text-secondary dark:text-dark-text-secondary">Data Engineering</p>
+      </div>
+      <button id="drawer-close-btn" type="button" aria-label="Close drawer" class="w-8 h-8 rounded border border-light-border dark:border-dark-border flex items-center justify-center text-light-text-secondary dark:text-dark-text-secondary hover:text-light-on-surface dark:hover:text-dark-on-surface">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+    </div>
+
+    <div class="grid grid-cols-2 gap-3">
+      <div class="p-3 rounded bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-border dark:border-dark-border">
+        <div class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Runtime Status</div>
+        <div id="drawer-agent-status" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface mt-0.5">Exception</div>
+      </div>
+      <div class="p-3 rounded bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-border dark:border-dark-border">
+        <div class="font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Current Load</div>
+        <div id="drawer-agent-load" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface mt-0.5 tabular-nums">91%</div>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-2">
+      <div class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Recent Execution Trace</div>
+      <div class="p-3 rounded bg-light-background dark:bg-dark-background border border-light-border dark:border-dark-border font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary flex flex-col gap-1">
+        <span>[14:22:08] trace_id=tr_99481a</span>
+        <span>[14:22:09] detected schema drift: orders_v3</span>
+        <span>[14:22:11] sandbox validation: PASS</span>
+        <span>[14:22:12] awaiting human gate: #AP-409</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="pt-4 border-t border-light-border dark:border-dark-border flex items-center gap-2">
+    <button type="button" class="flex-1 px-3 py-2 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md">Open Full Profile</button>
+    <button type="button" class="px-3 py-2 rounded bg-light-surface-elevated dark:bg-dark-surface-elevated border border-light-border dark:border-dark-border text-light-on-surface dark:text-dark-on-surface font-label text-label-md">Pause</button>
+  </div>
+</aside>
+
+<!-- COMMAND PALETTE MODAL -->
+<div id="cmd-palette" hidden class="fixed inset-0 z-50 bg-black/60 flex items-start justify-center pt-24 px-4">
+  <div class="w-full max-w-lg rounded-lg bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border overflow-hidden">
+    <div class="px-4 py-3 border-b border-light-border dark:border-dark-border flex items-center gap-2.5">
+      <i data-lucide="search" class="w-4 h-4 text-light-text-secondary dark:text-dark-text-secondary"></i>
+      <input type="text" placeholder="Jump to agent, workflow, approval, or module..." class="w-full bg-transparent border-none text-light-on-surface dark:text-dark-on-surface font-body text-body-md focus:ring-0 p-0">
+      <button id="cmd-close-btn" type="button" class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">ESC</button>
+    </div>
+    <div class="p-2 flex flex-col gap-1">
+      <div class="px-2.5 py-1 font-label text-label-sm text-light-text-secondary dark:text-dark-text-secondary">Quick Actions</div>
+      <button type="button" class="w-full px-2.5 py-2 rounded hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated flex items-center justify-between text-left">
+        <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Deploy New Digital Employee</span>
+        <span class="font-mono text-mono-sm text-light-text-secondary dark:text-dark-text-secondary">xAgents</span>
+      </button>
+      <button type="button" class="w-full px-2.5 py-2 rounded hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated flex items-center justify-between text-left">
+        <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Review 4 Pending Approvals</span>
+        <span class="font-mono text-mono-sm text-warning">xControl</span>
+      </button>
+      <button type="button" class="w-full px-2.5 py-2 rounded hover:bg-light-surface-elevated dark:hover:bg-dark-surface-elevated flex items-center justify-between text-left">
+        <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Inspect orders_v3 Schema Incident</span>
+        <span class="font-mono text-mono-sm text-error">xAutopilot</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    if (window.lucide) lucide.createIcons();
+
+    // Expandable sidebar groups
+    document.querySelectorAll('[data-nav-toggle]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = document.getElementById(btn.getAttribute('data-nav-toggle'));
+        if (target) target.hidden = !target.hidden;
+      });
+    });
+
+    // Theme toggle (Dark primary <-> Refined Light)
+    const themeBtn = document.getElementById('theme-toggle-btn');
+    if (themeBtn) {
+      themeBtn.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+      });
+    }
+
+    // Contextual Agent Drawer
+    const drawer = document.getElementById('agent-drawer');
+    const drawerClose = document.getElementById('drawer-close-btn');
+    document.querySelectorAll('[data-agent-select]').forEach(el => {
+      el.addEventListener('click', () => {
+        document.getElementById('drawer-agent-name').textContent = el.getAttribute('data-agent-select');
+        document.getElementById('drawer-agent-dept').textContent = el.getAttribute('data-agent-dept');
+        document.getElementById('drawer-agent-status').textContent = el.getAttribute('data-agent-status');
+        document.getElementById('drawer-agent-load').textContent = el.getAttribute('data-agent-load');
+        drawer.hidden = false;
+      });
+    });
+    if (drawerClose) drawerClose.addEventListener('click', () => { drawer.hidden = true; });
+
+    // Command Palette
+    const cmdTrigger = document.getElementById('cmd-palette-trigger');
+    const cmdModal = document.getElementById('cmd-palette');
+    const cmdClose = document.getElementById('cmd-close-btn');
+    if (cmdTrigger && cmdModal) {
+      cmdTrigger.addEventListener('click', () => { cmdModal.hidden = false; });
+      cmdClose.addEventListener('click', () => { cmdModal.hidden = true; });
+      document.addEventListener('keydown', (e) => {
+        if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          cmdModal.hidden = !cmdModal.hidden;
+        }
+        if (e.key === 'Escape') cmdModal.hidden = true;
+      });
+    }
+
+    // Directory search filter
+    const searchInput = document.getElementById('directory-search');
+    const tbody = document.getElementById('directory-tbody');
+    if (searchInput && tbody) {
+      searchInput.addEventListener('input', () => {
+        const q = searchInput.value.toLowerCase();
+        tbody.querySelectorAll('tr').forEach(row => {
+          row.hidden = !row.textContent.toLowerCase().includes(q);
+        });
+      });
+    }
+  });
+</script>
+
+
+</body></html>
